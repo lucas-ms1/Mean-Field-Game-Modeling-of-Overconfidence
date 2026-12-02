@@ -1,6 +1,6 @@
-# Code (simulation + replication scripts)
+# Reference code (simulation and artifact scripts)
 
-This folder contains the Python code used to generate the contents of `../paper_artifacts/` (run-level CSVs, summary JSONs, figures, and LaTeX tables).
+> **Status (August 2026):** The frozen artifacts in `../paper_artifacts/` were generated under an earlier price-impact implementation. This code is retained as the current reference implementation, but it is not a verified replication path for those archived artifacts or for the numerical claims in the manuscript.
 
 ## Install
 
@@ -12,7 +12,7 @@ python -m venv .venv
 pip install -e .
 ```
 
-## Generate paper artifacts
+## Generate reference-code artifacts
 
 ```bash
 python -m scripts.build_paper_artifacts --help
